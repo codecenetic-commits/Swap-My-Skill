@@ -1,0 +1,82 @@
+/*
+ * Animation performance guide
+ *
+ * This file demonstrates how to handle animations for users who prefer reduced motion
+ * or when performance optimization is needed.
+ */
+
+/* 
+ * When prefers-reduced-motion is set to reduce, 
+ * we disable all non-essential animations
+ */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  /* Disable parallax effects */
+  .parallax {
+    transform: none !important;
+  }
+  
+  /* Disable floating animations */
+  .animate-float {
+    animation: none;
+  }
+  
+  /* Disable Three.js canvas if it's heavy */
+  .three-canvas {
+    display: none;
+  }
+}
+
+/* 
+ * For users who prefer more motion, we can enhance animations
+ */
+@media (prefers-reduced-motion: no-preference) {
+  /* Enhanced animations for users who can handle them */
+  .enhanced-animation {
+    animation-duration: 0.8s;
+    transition-duration: 0.3s;
+  }
+}
+
+/* 
+ * Utility classes for toggling animations
+ * These can be used with JavaScript to dynamically enable/disable animations
+ */
+.animations-enabled {
+  /* Default animation settings */
+}
+
+.animations-disabled {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* 
+ * Performance optimization tips:
+ * 
+ * 1. Use transform and opacity for animations (GPU accelerated)
+ * 2. Limit the use of box-shadow and text-shadow in animations
+ * 3. Use will-change property sparingly and only when needed
+ * 4. Deactivate animations on hidden elements
+ * 5. Use requestAnimationFrame for custom animations
+ * 6. Debounce scroll and resize event handlers
+ */
+
+/* Example of GPU-friendly animation */
+.gpu-animation {
+  will-change: transform, opacity;
+  transform: translateZ(0); /* Create a new compositor layer */
+}
+
+/* Disable animations on low-end devices */
+@media (max-width: 768px) {
+  .heavy-animation {
+    animation: none;
+  }
+}
