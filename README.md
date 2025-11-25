@@ -1,19 +1,14 @@
-# SwapMySkill Landing Page
+# SwapMySkill - Skill Exchange Platform
 
-A visually stunning, responsive landing page for SwapMySkill - a skill-for-skill exchange marketplace. Built with modern web technologies and focusing on exceptional user experience.
+A visually stunning, responsive landing page for SwapMySkill - a skill-for-skill exchange marketplace. The focus is entirely on visual design, animations, responsiveness, and UX with no business logic or backend integration.
 
-## Features
+![SwapMySkill Preview](public/logo.svg)
 
-- **Responsive Design**: Mobile-first approach with breakpoints at 640px, 768px, 1024px, and 1280px
-- **Immersive Hero Section**: 3D visualization with Three.js and animated CTAs
-- **Smooth Animations**: Framer Motion for UI micro-interactions and GSAP for complex animations
-- **Smooth Scrolling**: Lenis for buttery smooth scroll experience
-- **Dark/Light Theme**: Toggle between themes with persistent localStorage support
-- **Accessible UI**: Semantic HTML, keyboard navigation, and proper ARIA attributes
-- **Performance Optimized**: Lazy-loaded 3D scenes and optimized assets
-- **User Authentication**: Firebase-powered signup/login with Google OAuth
+## 🌟 Overview
 
-## Tech Stack
+SwapMySkill is a platform where users can exchange skills instead of money. Create a profile, list your skills, connect with others, and trade knowledge directly.
+
+## 🛠️ Technologies Used
 
 - **Next.js 14** (App Router)
 - **Tailwind CSS** (Utility-first styling)
@@ -23,137 +18,40 @@ A visually stunning, responsive landing page for SwapMySkill - a skill-for-skill
 - **Three.js** (Subtle hero/ambient 3D)
 - **Shadcn/UI + Radix UI** (Accessible UI primitives)
 - **SCSS** (Custom styling tokens)
-- **Firebase** (Authentication)
 
-## Getting Started
+## ✨ Key Features
 
-### Prerequisites
+### Visual Design
+- Pixel-perfect responsive layout (mobile → tablet → desktop)
+- Immersive hero section with 3D visualization
+- Clean geometric typography with Inter and Plus Jakarta Sans
+- Custom color system with CSS variables and Tailwind theme extension
+- Consistent visual system with cards, badges, and microcards
 
-- Node.js 18.x or later
-- npm or yarn
+### Animations
+- Smooth scroll with Lenis
+- Framer Motion for UI micro-interactions
+- GSAP for complex scroll-triggered animations
+- Three.js for 3D visualizations
+- GPU-friendly transforms for optimal performance
+- Respect for `prefers-reduced-motion` media query
 
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd swapmyskill-landing
-   ```
-
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-### Development
-
-Run the development server:
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) to view the application.
-
-### Build
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-### Deployment
-
-Deploy to Vercel or any Next.js compatible hosting platform:
-
-```bash
-npm run deploy
-```
-
-## Design Tokens
-
-### Colors
-
-- **Primary**: `#3b82f6` (blue-500)
-- **Secondary**: `#8b5cf6` (violet-500)
-- **Accent**: `#ec4899` (pink-500)
-- **Gradients**: 
-  - Primary: `linear-gradient(90deg, #3b82f6, #8b5cf6)`
-  - Secondary: `linear-gradient(90deg, #8b5cf6, #ec4899)`
-
-### Typography
-
-- **Body Font**: Inter
-- **Heading Font**: Plus Jakarta Sans
-- **Scale**: xs → 6xl (using Tailwind's default scale)
-
-### Spacing
-
-- xs: 0.25rem
-- sm: 0.5rem
-- md: 1rem
-- lg: 1.5rem
-- xl: 2rem
-- 2xl: 3rem
-- 3xl: 4rem
-
-## Animations & Performance
-
-### Animation Libraries
-
-1. **Framer Motion**: Used for UI micro-interactions, hover effects, and page transitions
-2. **GSAP**: Used for complex scroll-triggered animations
-3. **Three.js**: Used for the 3D hero visualization
-
-### Performance Considerations
-
-- **Reduced Motion**: All animations respect the `prefers-reduced-motion` media query
-- **Lazy Loading**: Three.js scene is dynamically imported and only loaded on client-side
-- **GPU Acceleration**: Animations use `transform` and `opacity` for optimal performance
-- **Scroll Optimization**: Lenis provides smooth scrolling with minimal performance impact
-
-### Disabling Heavy Animations
-
-To disable heavy animations for performance testing:
-
-1. Enable "Reduce Motion" in your OS settings
-2. Or manually set `prefers-reduced-motion: reduce` in browser dev tools
-
-## Accessibility
-
-### Features
-
+### Accessibility
 - Semantic HTML structure
-- Proper heading hierarchy (h1-h6)
-- ARIA labels for interactive elements
-- Keyboard navigation support
-- Focus indicators for interactive elements
+- Keyboard-focus states
+- ARIA attributes on interactive elements
 - Color contrast >= 4.5:1 for body text
 - Screen reader friendly content
 
-### Testing
-
-Tested with:
-- Keyboard navigation
-- Screen readers
-- High contrast mode
-- Zoom up to 200%
-
-## Component Structure
+## 📁 Project Structure
 
 ```
 src/
 ├── app/
 │   ├── layout.tsx
 │   ├── page.tsx
-│   └── auth/
-│       ├── page.tsx
-│       └── auth-client.tsx
+│   └── design/
+│       └── page.tsx
 ├── components/
 │   ├── Navigation.tsx
 │   ├── Hero.tsx
@@ -167,58 +65,64 @@ src/
 │   ├── PricingAndFAQ.tsx
 │   ├── Footer.tsx
 │   ├── ThemeProvider.tsx
-│   └── LenisProvider.tsx
+│   ├── LenisProvider.tsx
+│   └── [Additional component demos]
 ├── lib/
 │   ├── utils.ts
-│   └── firebase.ts
+│   ├── scrollUtils.ts
+│   └── threeUtils.ts
 ├── styles/
-│   └── globals.scss
+│   ├── globals.scss
+│   ├── animation-performance.scss
+│   └── accessibility.md
 └── public/
-    └── (static assets)
+    ├── logo.svg
+    └── avatars/
 ```
 
-## Authentication
+## 🚀 Getting Started
 
-The application includes a complete authentication system powered by Firebase Authentication with the following features:
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-### Routes
-- `/auth` - Combined signup/login page with tab switching
-- `/dashboard` - User dashboard (protected route)
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-### Features
-- Email/password signup and login
-- Google OAuth integration
-- Responsive form with validation
-- Password visibility toggle
-- Loading states and error handling
-- Automatic redirect after authentication
-- Protected routes for dashboard
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Firebase Configuration
-The Firebase configuration is located in `src/lib/firebase.ts` and includes:
-- Firebase initialization with provided credentials
-- Authentication service setup
-- Google provider configuration
+## 📦 Deployment
 
-## Environment Variables
+- Build command: `npm run build`
+- Export command: `npm run export`
+- Ready for deployment to Vercel or any Next.js compatible hosting platform
 
-Create a `.env.local` file in the root directory with the following variables:
+## 🧪 Testing
 
-```env
-NEXT_PUBLIC_CLOUDINARY_API_KEY=your_cloudinary_api_key
+Refer to [TESTING.md](TESTING.md) for comprehensive testing guidelines including cross-browser compatibility, device testing, performance testing, and accessibility testing.
 
-```
+## 📖 Documentation
 
-For Cloudinary setup instructions, see [CLOUDINARY_SETUP.md](CLOUDINARY_SETUP.md).
+- [Project Summary](PROJECT_SUMMARY.md)
+- [Design System](src/styles/DESIGN_SYSTEM.md)
+- [Animation Performance Guidelines](src/styles/animation-performance.scss)
+- [Accessibility Features](src/styles/accessibility.md)
 
-## Contributing
+## 🔮 Future Enhancements
 
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a pull request
+- Light/dark theme toggle with localStorage persistence
+- Tiny onboarding modal to demonstrate matching flow
+- Lottie for simple animated icons
+- Additional animation libraries for specific use cases
+- Performance monitoring and optimization
 
-## License
+## 🤝 Contributing
 
-This project is licensed under the MIT License.
+This project demonstrates a modern, visually appealing, and highly functional web application built with cutting-edge technologies. It showcases best practices in responsive design, accessibility, performance optimization, and user experience.
+
+## 📄 License
+
+This project is proprietary and confidential. All rights reserved.
