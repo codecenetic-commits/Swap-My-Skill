@@ -102,7 +102,7 @@ export default function BlogPage() {
           {/* Blog Grid */}
           <section className="py-12 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
                 {/* Blog Card 1 */}
                 <article className="bg-white rounded-xl shadow-sm overflow-hidden transition-transform duration-300 hover:shadow-md hover:-translate-y-1">
                   <div className="aspect-[16/9] overflow-hidden">
@@ -217,6 +217,88 @@ export default function BlogPage() {
                         </div>
                       </div>
                       <a href="/blog/post/web-design-trends.html" className="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Read more
+                        <svg className="ml-1 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                          <path fillRule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                {/* New Blog Card 4 - AI & Automation */}
+                <article className="bg-white rounded-xl shadow-sm overflow-hidden transition-transform duration-300 hover:shadow-md hover:-translate-y-1">
+                  <div className="aspect-[16/9] overflow-hidden">
+                    <img 
+                      src="https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                      alt="AI and automation concept with robotic arms and digital interfaces" 
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <div className="mb-3">
+                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-purple-100 text-purple-800">
+                        Technology
+                      </span>
+                    </div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-3">
+                      AI & Automation
+                    </h2>
+                    <p className="text-gray-600 mb-4">
+                      Explore cutting-edge AI and automation tools including chatbots, AI resume analyzers, image generators, Python automation scripts, and WhatsApp automation tools.
+                    </p>
+                    <div className="flex items-center justify-between">
+                      <div className="flex items-center space-x-3">
+                        <div className="flex-shrink-0">
+                          <div className="bg-gray-200 border-2 border-dashed rounded-xl w-10 h-10" />
+                        </div>
+                        <div>
+                          <p className="text-sm font-medium text-gray-900">Tech Team</p>
+                          <p className="text-sm text-gray-500">Nov 26, 2025 · 8 min read</p>
+                        </div>
+                      </div>
+                      <a href="/blog/post/ai-automation.html" className="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Read more
+                        <svg className="ml-1 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                          <path fillRule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                {/* New Blog Card 5 - Business / Startup Side */}
+                <article className="bg-white rounded-xl shadow-sm overflow-hidden transition-transform duration-300 hover:shadow-md hover:-translate-y-1">
+                  <div className="aspect-[16/9] overflow-hidden">
+                    <img 
+                      src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                      alt="Business strategy and startup concepts with charts and planning materials" 
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <div className="mb-3">
+                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800">
+                        Marketing
+                      </span>
+                    </div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-3">
+                      Business / Startup Side
+                    </h2>
+                    <p className="text-gray-600 mb-4">
+                      Essential business and startup strategies including landing page optimization, brand kit creation, competitor analysis, social media content calendars, and SEO keyword research with downloadable packs.
+                    </p>
+                    <div className="flex items-center justify-between">
+                      <div className="flex items-center space-x-3">
+                        <div className="flex-shrink-0">
+                          <div className="bg-gray-200 border-2 border-dashed rounded-xl w-10 h-10" />
+                        </div>
+                        <div>
+                          <p className="text-sm font-medium text-gray-900">Business Team</p>
+                          <p className="text-sm text-gray-500">Nov 26, 2025 · 9 min read</p>
+                        </div>
+                      </div>
+                      <a href="/blog/post/business-startup-side.html" className="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
                         Read more
                         <svg className="ml-1 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
                           <path fillRule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />

@@ -59,6 +59,26 @@ const blogPosts = [
     readTime: "9 min read",
     author: "Morgan Taylor",
     image: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id: 7,
+    title: "AI & Automation",
+    excerpt: "Explore cutting-edge AI and automation tools including chatbots, AI resume analyzers, image generators, Python automation scripts, and WhatsApp automation tools.",
+    date: "November 26, 2025",
+    category: "technology",
+    readTime: "8 min read",
+    author: "Tech Team",
+    image: "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id: 8,
+    title: "Business / Startup Side",
+    excerpt: "Essential business and startup strategies including landing page optimization, brand kit creation, competitor analysis, social media content calendars, and SEO keyword research with downloadable packs.",
+    date: "November 26, 2025",
+    category: "marketing",
+    readTime: "9 min read",
+    author: "Business Team",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
   }
 ];
 
@@ -205,6 +225,10 @@ function renderBlogPosts() {
       filename = 'advanced-javascript-tips.html';
     } else if (slug.includes('web-design')) {
       filename = 'web-design-trends.html';
+    } else if (slug.includes('ai') || slug.includes('automation')) {
+      filename = 'ai-automation.html';
+    } else if (slug.includes('business') || slug.includes('startup')) {
+      filename = 'business-startup-side.html';
     } else {
       // Default fallback
       filename = 'what-is-seo.html';

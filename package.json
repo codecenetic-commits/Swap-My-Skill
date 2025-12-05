@@ -7,10 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "export": "next export",
-    "deploy": "next build && next export",
+    "export": "next build",
+    "deploy": "next build",
     "test": "jest",
-    "firebase-deploy": "next build && next export && firebase deploy --only hosting"
+    "firebase-deploy": "next build && firebase deploy --only hosting"
   },
   "dependencies": {
     "@cloudinary/react": "^1.14.3",
