@@ -1,127 +1,106 @@
-# SwapMySkill - Skill Exchange Platform
+# 🔄 SwapMySkill - Trade Skills, Not Money
 
-A visually stunning, responsive landing page for SwapMySkill - a skill-for-skill exchange marketplace. The focus is entirely on visual design, animations, responsiveness, and UX with no business logic or backend integration.
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-black?style=flat-square&logo=framer)](https://www.framer.com/motion/)
+[![Three.js](https://img.shields.io/badge/Three.js-r181-black?style=flat-square&logo=three.js)](https://threejs.org/)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg?style=flat-square)](LICENSE)
 
-![SwapMySkill Preview](public/logo.svg)
+**SwapMySkill** is a cutting-edge, visually immersive skill-exchange platform designed to connect talent without the need for financial transactions. Built with a focus on high-performance animations, responsive design, and exceptional user experience.
 
-## 🌟 Overview
+---
 
-SwapMySkill is a platform where users can exchange skills instead of money. Create a profile, list your skills, connect with others, and trade knowledge directly.
+## ✨ Features
 
-## 🛠️ Technologies Used
+### 🎨 Visual & UX Excellence
+- **Immersive 3D Hero:** Dynamic Three.js visualizations for a modern, high-tech feel.
+- **Fluid Animations:** Seamless transitions powered by Framer Motion and GSAP.
+- **Smooth Scrolling:** Integrated Lenis for a premium, buttery-smooth browsing experience.
+- **Pixel-Perfect Responsive Design:** Optimized for all devices, from mobile to ultra-wide displays.
+- **Modern Typography:** Clean, readable geometric fonts (Inter & Plus Jakarta Sans).
 
-- **Next.js 14** (App Router)
-- **Tailwind CSS** (Utility-first styling)
-- **Framer Motion** (UI micro-interactions)
-- **Lenis** (Smooth scroll)
-- **GSAP** (Complex timeline/scroll triggers)
-- **Three.js** (Subtle hero/ambient 3D)
-- **Shadcn/UI + Radix UI** (Accessible UI primitives)
-- **SCSS** (Custom styling tokens)
+### 🚀 High-Level SEO & Performance
+- **Optimized Metadata:** Comprehensive meta tags, OpenGraph, and Twitter cards for maximum social visibility.
+- **Structured Data:** Integrated JSON-LD (Schema.org) for enhanced search engine results.
+- **Sitemap & Robots:** Fully configured `sitemap.xml` and `robots.txt` for efficient crawling.
+- **Analytics Ready:** Pre-configured Google Analytics and speed insights tracking.
+- **PWA Ready:** Web manifest included for native-like mobile experience.
 
-## ✨ Key Features
+### 🛡️ Robust Architecture
+- **Next.js 15 (App Router):** Leveraging the latest React features and server-side optimization.
+- **Shadcn UI & Radix UI:** Accessible, customizable, and high-quality UI components.
+- **Modular Component Design:** Highly reusable and maintainable codebase.
 
-### Visual Design
-- Pixel-perfect responsive layout (mobile → tablet → desktop)
-- Immersive hero section with 3D visualization
-- Clean geometric typography with Inter and Plus Jakarta Sans
-- Custom color system with CSS variables and Tailwind theme extension
-- Consistent visual system with cards, badges, and microcards
+---
 
-### Animations
-- Smooth scroll with Lenis
-- Framer Motion for UI micro-interactions
-- GSAP for complex scroll-triggered animations
-- Three.js for 3D visualizations
-- GPU-friendly transforms for optimal performance
-- Respect for `prefers-reduced-motion` media query
+## 🛠️ Tech Stack
 
-### Accessibility
-- Semantic HTML structure
-- Keyboard-focus states
-- ARIA attributes on interactive elements
-- Color contrast >= 4.5:1 for body text
-- Screen reader friendly content
+- **Core:** [Next.js](https://nextjs.org/), [React](https://reactjs.org/), [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/), [Sass (SCSS)](https://sass-lang.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/), [GSAP](https://greensock.com/gsap/), [Lenis](https://lenis.darkroom.engineering/)
+- **3D Graphics:** [Three.js](https://threejs.org/)
+- **UI Components:** [Shadcn/UI](https://ui.shadcn.com/), [Lucide React](https://lucide.dev/)
+
+---
 
 ## 📁 Project Structure
 
-```
+```bash
 src/
-├── app/
-│   ├── layout.tsx
-│   ├── page.tsx
-│   └── design/
-│       └── page.tsx
-├── components/
-│   ├── Navigation.tsx
-│   ├── Hero.tsx
-│   ├── ThreeScene.tsx
-│   ├── StepFlow.tsx
-│   ├── FeaturedExchanges.tsx
-│   ├── ExploreSkills.tsx
-│   ├── TrustAndSafety.tsx
-│   ├── CreatorGrowth.tsx
-│   ├── Testimonials.tsx
-│   ├── PricingAndFAQ.tsx
-│   ├── Footer.tsx
-│   ├── ThemeProvider.tsx
-│   ├── LenisProvider.tsx
-│   └── [Additional component demos]
-├── lib/
-│   ├── utils.ts
-│   ├── scrollUtils.ts
-│   └── threeUtils.ts
-├── styles/
-│   ├── globals.scss
-│   ├── animation-performance.scss
-│   └── accessibility.md
-└── public/
-    ├── logo.svg
-    └── avatars/
+├── app/              # Next.js App Router (Layouts, Pages, Styles)
+├── components/       # UI Components (Feature-specific & Common)
+│   ├── ui/           # Radix-based base components
+│   └── ...           # Specialized animations & sections
+├── contexts/         # React Contexts (User, Notifications)
+├── lib/              # Utilities, Hooks, and API helpers
+└── styles/           # Global styles and Design Tokens
+public/               # Static assets (Images, Icons, SEO files)
 ```
+
+---
 
 ## 🚀 Getting Started
 
-1. Install dependencies:
+### Prerequisites
+- Node.js 18.x or later
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/yourusername/swapmyskill.git
+   cd swapmyskill
+   ```
+
+2. **Install dependencies:**
    ```bash
    npm install
    ```
 
-2. Run the development server:
+3. **Run the development server:**
    ```bash
    npm run dev
    ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+4. **Open the project:**
+   Navigate to [http://localhost:3000](http://localhost:3000).
+
+---
 
 ## 📦 Deployment
 
-- Build command: `npm run build`
-- Export command: `npm run export`
-- Ready for deployment to Vercel or any Next.js compatible hosting platform
+The project is optimized for deployment on [Vercel](https://vercel.com) or [Firebase Hosting](https://firebase.google.com/docs/hosting).
 
-## 🧪 Testing
+```bash
+# Build for production
+npm run build
 
-Refer to [TESTING.md](TESTING.md) for comprehensive testing guidelines including cross-browser compatibility, device testing, performance testing, and accessibility testing.
+# Firebase deployment (if configured)
+npm run firebase-deploy
+```
 
-## 📖 Documentation
-
-- [Project Summary](PROJECT_SUMMARY.md)
-- [Design System](src/styles/DESIGN_SYSTEM.md)
-- [Animation Performance Guidelines](src/styles/animation-performance.scss)
-- [Accessibility Features](src/styles/accessibility.md)
-
-## 🔮 Future Enhancements
-
-- Light/dark theme toggle with localStorage persistence
-- Tiny onboarding modal to demonstrate matching flow
-- Lottie for simple animated icons
-- Additional animation libraries for specific use cases
-- Performance monitoring and optimization
-
-## 🤝 Contributing
-
-This project demonstrates a modern, visually appealing, and highly functional web application built with cutting-edge technologies. It showcases best practices in responsive design, accessibility, performance optimization, and user experience.
+---
 
 ## 📄 License
 
